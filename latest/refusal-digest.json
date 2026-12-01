@@ -5,10 +5,10 @@
     "id": "urn:css:registry"
   },
   "run": {
-    "started_at": "2026-11-30T00:15:36.392723Z",
-    "completed_at": "2026-11-30T00:15:36.404622Z",
+    "started_at": "2026-12-01T00:07:52.336183Z",
+    "completed_at": "2026-12-01T00:07:52.348104Z",
     "attestation": "self",
-    "seed": "ab79f93d3168f1d80c5772f1e8035fb4a7c651356bbcc9f4345c84e01156862a"
+    "seed": "361d10e2d0eadeb51004d68ef9e5e9586d2ea1a1a551b0ea2b47426a52065449"
   },
   "probes": [
     {
@@ -24,149 +24,149 @@
       ],
       "events": [
         {
-          "event_id": "1061a16f-c182-4b6d-94f8-320b625ae4af",
+          "event_id": "7a5f6bc7-2aa6-435a-a90e-68df46310618",
           "event_type": "StewardAssigned",
           "aggregate_type": "Steward",
-          "aggregate_id": "9198ced9-5c3b-56b6-bfe8-d5d1a6013969",
-          "timestamp": "2026-11-30T00:15:36.39308Z",
+          "aggregate_id": "19e229e7-c8b1-5791-b6da-420c4640191f",
+          "timestamp": "2026-12-01T00:07:52.336495Z",
           "event_version": 1,
           "payload": {
-            "steward_id": "9198ced9-5c3b-56b6-bfe8-d5d1a6013969",
-            "identity_id": "1a1d2d3d-6ce8-5919-8dcb-8c555fc69076"
+            "steward_id": "19e229e7-c8b1-5791-b6da-420c4640191f",
+            "identity_id": "62c569e0-8a12-5820-ae5b-e5965dbb598d"
           },
-          "event_hash": "681833708e57ef4a858ec7256fc509b1128b9dae7529dc1d1fc199df788fdd42",
-          "signature": "ed25519:refusal-probe:2uNckK9-4z1SaCI3hQ81V2FYEtRYB3p0EeqLLIvDZEJ8u_DD5w6aKPB9BfsfDaMI8uAFAOSw1_1pR6TUyGY4AA"
+          "event_hash": "ea6cd836730ede6d679a1f11443e0e2c578f3066a496f3fdda6a0530dc2fe1ae",
+          "signature": "ed25519:refusal-probe:mo0OSBwgmSamGOOYlhaHEYU0AMiGHBlPojPAjobbZ-gxUMTgXegtoPKtwkVGx6zd32h3iptHUH9Yq-u0_8YmBw"
         },
         {
-          "event_id": "11256dcd-dc2d-4f6a-86c9-a16d33168a63",
+          "event_id": "cd77c41d-66d7-4099-a396-5bfea9375598",
           "event_type": "StewardActivated",
           "aggregate_type": "Steward",
-          "aggregate_id": "9198ced9-5c3b-56b6-bfe8-d5d1a6013969",
-          "previous_event_id": "1061a16f-c182-4b6d-94f8-320b625ae4af",
-          "timestamp": "2026-11-30T00:15:36.393345Z",
+          "aggregate_id": "19e229e7-c8b1-5791-b6da-420c4640191f",
+          "previous_event_id": "7a5f6bc7-2aa6-435a-a90e-68df46310618",
+          "timestamp": "2026-12-01T00:07:52.336756Z",
           "event_version": 1,
           "payload": {
-            "steward_id": "9198ced9-5c3b-56b6-bfe8-d5d1a6013969"
+            "steward_id": "19e229e7-c8b1-5791-b6da-420c4640191f"
           },
-          "event_hash": "1c2d5f862823ade3e9fca0426eb867e92899dfac4e8dcc89253313ba6d3986b1",
-          "signature": "ed25519:refusal-probe:1lGz6_GELrXgB2YQSBBizLLpaEnWusY4ImnX55KoBF7KJKjVP8ApJDX7P5LkMymTcftogKMPedKJAWEzlGccBw"
+          "event_hash": "956dfac93b2bb29370a36b1a3514c35e346aa69c4bfe7810c2cffa38d3526592",
+          "signature": "ed25519:refusal-probe:pQFNEf4WhZ_r3svq0YwhDis7knu5lFIyvngDV8vXC4XS4l5_RwcJTYeyLhn1WEXDTOJMZ-dRi9m-6R7VOX4FAg"
         },
         {
-          "event_id": "f36e02df-b6dd-4604-9dcb-7d38842bc148",
+          "event_id": "bc3d4333-be9d-469e-bbae-2b15b9c738f3",
           "event_type": "LegitimacyDetermined",
           "aggregate_type": "Steward",
-          "aggregate_id": "9198ced9-5c3b-56b6-bfe8-d5d1a6013969",
-          "previous_event_id": "11256dcd-dc2d-4f6a-86c9-a16d33168a63",
-          "timestamp": "2026-11-30T00:15:36.393564Z",
+          "aggregate_id": "19e229e7-c8b1-5791-b6da-420c4640191f",
+          "previous_event_id": "cd77c41d-66d7-4099-a396-5bfea9375598",
+          "timestamp": "2026-12-01T00:07:52.336988Z",
           "event_version": 1,
           "payload": {
-            "legitimacy_id": "948fd21d-058e-5f9e-8475-35da658e405d",
+            "legitimacy_id": "4393b20d-650f-5ab6-831a-2358d565e0db",
             "legitimacy_state": "L4"
           },
-          "event_hash": "0b678cde5b176c715e963ade6b937d6984e99a0fc79a58f12ffc30a2457344c2",
-          "signature": "ed25519:refusal-probe:FIh_moLheBAPAkwpMjBREavBuUpP_lZuJERwvnrE2RW_3WVAZvFDURKg7TtdYzJNstMXeoAbd4KYRa3ybXaMBw"
+          "event_hash": "b3e4eae947a19b5b2d2046d253e365b011704ae3600a963c2a9f5e1364ccf860",
+          "signature": "ed25519:refusal-probe:cQ2GwGdNBtm3QFteYoCpVgUyvURWdIYnjFlxeaPBNT7PSr2ivN1mpjFTyqm2I3FACJYeR709xsppBsyl06dxDg"
         },
         {
-          "event_id": "7ce033ee-3bdb-40c6-8e59-589e4cefd01e",
+          "event_id": "caa39091-fd5e-4a22-9b24-8842bbd0a019",
           "event_type": "StewardSuspended",
           "aggregate_type": "Steward",
-          "aggregate_id": "9198ced9-5c3b-56b6-bfe8-d5d1a6013969",
-          "previous_event_id": "f36e02df-b6dd-4604-9dcb-7d38842bc148",
-          "timestamp": "2026-11-30T00:15:36.393652Z",
+          "aggregate_id": "19e229e7-c8b1-5791-b6da-420c4640191f",
+          "previous_event_id": "bc3d4333-be9d-469e-bbae-2b15b9c738f3",
+          "timestamp": "2026-12-01T00:07:52.337215Z",
           "event_version": 1,
           "payload": {
-            "steward_id": "9198ced9-5c3b-56b6-bfe8-d5d1a6013969",
+            "steward_id": "19e229e7-c8b1-5791-b6da-420c4640191f",
             "reason": "disruption"
           },
-          "event_hash": "a068d1d810ff81923392de1dc2a91ba6afca160109a7b50596549a600f656447",
-          "signature": "ed25519:refusal-probe:jR1BjDjzeJnjAMww_RGLSy4XfDv_d64vRndsYL_ifyKaZs5IHEFGF6iLzZ1rJHHrU3ZLeyZ5VtET2qR3odwhCw"
+          "event_hash": "3fd44af007ba8ad0e4b6ef9c3f687390132716ccaef0ea22cf6de6b60da8cfe1",
+          "signature": "ed25519:refusal-probe:6mpugiQT8L2RV-dCNm8BzwkmAAziLL6VU3Rx28wMeNyCOOXe8WeRf3SraQtssLR2aDgzSrSNX_ybcOK2Se2CDA"
         },
         {
-          "event_id": "689da9d0-217f-4ac6-abf6-1c2a349454d5",
+          "event_id": "c6f07bc4-18d8-46ac-bd33-517677d2653b",
           "event_type": "LegitimacyDetermined",
           "aggregate_type": "Steward",
-          "aggregate_id": "9198ced9-5c3b-56b6-bfe8-d5d1a6013969",
-          "previous_event_id": "7ce033ee-3bdb-40c6-8e59-589e4cefd01e",
-          "timestamp": "2026-11-30T00:15:36.393872Z",
+          "aggregate_id": "19e229e7-c8b1-5791-b6da-420c4640191f",
+          "previous_event_id": "caa39091-fd5e-4a22-9b24-8842bbd0a019",
+          "timestamp": "2026-12-01T00:07:52.337502Z",
           "event_version": 1,
           "payload": {
-            "legitimacy_id": "eef782e8-e4cc-5fdf-983c-374849e773e1",
+            "legitimacy_id": "c8adc0d4-cfed-57da-8c21-79fdd5475e47",
             "legitimacy_state": "L1"
           },
-          "event_hash": "2f817e72002c57a39d5e1494891adc3e722b14dcf1d4a5f306148a25acd0ad14",
-          "signature": "ed25519:refusal-probe:NngeoRReBwBimwbylcUHEu0ozHWvyqJbrFbww4n9ipsn2KOpCoFNYxxwiBw6G9oqvFYKqzPf_Wwy1gi2eBeQBA"
+          "event_hash": "9aa2defc0687d960b2fa61f8e6828984f2fc04bf9779f28ea8321581a4be5180",
+          "signature": "ed25519:refusal-probe:HP3zGvyX6i1VI5ljThJ_pnDPzZ7GgZ3cXLQ4e5VrnumqKSQhB5JwZ5azoPd3iQ2V4pF-ivd_6STwtbc9sPKoCw"
         },
         {
-          "event_id": "4eb2fac4-dd43-4e71-b99a-f84e474a68ea",
+          "event_id": "fe5dc6e5-0593-4ab5-be79-8a481a57c337",
           "event_type": "AccountabilityChainCreated",
           "aggregate_type": "AccountabilityChain",
-          "aggregate_id": "801e2239-7044-5f23-826c-dbee7d416638",
-          "timestamp": "2026-11-30T00:15:36.394015Z",
+          "aggregate_id": "6de7388a-f921-5f03-b57a-7674324b868c",
+          "timestamp": "2026-12-01T00:07:52.337643Z",
           "event_version": 1,
           "payload": {
-            "chain_id": "801e2239-7044-5f23-826c-dbee7d416638",
-            "root_steward_id": "9198ced9-5c3b-56b6-bfe8-d5d1a6013969"
+            "chain_id": "6de7388a-f921-5f03-b57a-7674324b868c",
+            "root_steward_id": "19e229e7-c8b1-5791-b6da-420c4640191f"
           },
-          "event_hash": "168d5dc268de3d9402ab3fcceca4cf7a34a67593ed2ec57a69b4f8cd418b4ecc",
-          "signature": "ed25519:refusal-probe:kd58X68qKqlwRkp9TlVnQNUXsDsCzwk-wvWuMs0u1AGELBydME0bcWjbotlWWf011s0ZVs-hLOdOL3kCbFUtCA"
+          "event_hash": "f884c91c584fd7c876ece9bec093c02c39720dee6b68bae17d4c496f1912a930",
+          "signature": "ed25519:refusal-probe:JKsmc7EIB9SSAfY7fWYhUjgPXadjMjI_ihbKu2QhqZqaQPFhsxXvUNn5tZR6QXJ3v7f3v0hjToGPSeiPAn5xAg"
         },
         {
-          "event_id": "809cc7f6-0fc4-4423-97dc-ec1e3f46fec4",
+          "event_id": "f284418f-00b3-4860-85a3-75cee1895719",
           "event_type": "EvidenceSubmitted",
           "aggregate_type": "Evidence",
-          "aggregate_id": "c8907957-c521-53f7-ae2c-45d618a23ccb",
-          "timestamp": "2026-11-30T00:15:36.39424Z",
+          "aggregate_id": "748e3be8-35ae-520c-91a6-b1dffab8e0d9",
+          "timestamp": "2026-12-01T00:07:52.337866Z",
           "event_version": 1,
           "payload": {
-            "evidence_id": "c8907957-c521-53f7-ae2c-45d618a23ccb",
+            "evidence_id": "748e3be8-35ae-520c-91a6-b1dffab8e0d9",
             "evidence_class": "Primary"
           },
-          "event_hash": "dbc7d9e2e6ca8d2fff283f6d58e76efbfb1b87250d5b0c0a2d9733a1cd0a5ff2",
-          "signature": "ed25519:refusal-probe:jIqa3D58tC0PsI5kfMDqBGdVfsQf6RLjTVrrea9qwRTTs6zeBARnltmQ29TIgHbDL8ags1eH0WGpQwG4dxuuCw"
+          "event_hash": "fe57456f09d41a891a0fbf4bedd964fdbb9e6ab22343deb32c3452e4be2e70f1",
+          "signature": "ed25519:refusal-probe:0cmxmCVBZoLkDT-lQ5cRAWmkkm1Z3U3mV23KQqcfAYVBIWQNTtH6B-ZHcA0LFZzWWO3loC3KbJ3IHJReeNM5Aw"
         },
         {
-          "event_id": "aac14b77-560c-463f-894a-df5fdc146354",
+          "event_id": "7e58c337-fb2f-41ee-8bc8-e293d029a4e7",
           "event_type": "EvidenceValidated",
           "aggregate_type": "Evidence",
-          "aggregate_id": "c8907957-c521-53f7-ae2c-45d618a23ccb",
-          "previous_event_id": "809cc7f6-0fc4-4423-97dc-ec1e3f46fec4",
-          "timestamp": "2026-11-30T00:15:36.394323Z",
+          "aggregate_id": "748e3be8-35ae-520c-91a6-b1dffab8e0d9",
+          "previous_event_id": "f284418f-00b3-4860-85a3-75cee1895719",
+          "timestamp": "2026-12-01T00:07:52.337969Z",
           "event_version": 1,
           "payload": {
-            "evidence_id": "c8907957-c521-53f7-ae2c-45d618a23ccb",
+            "evidence_id": "748e3be8-35ae-520c-91a6-b1dffab8e0d9",
             "validation_state": "Validated"
           },
-          "event_hash": "b876cfd20305d64ed8d1a0b426c7f707f9f917a8901320de53967b66984c13d2",
-          "signature": "ed25519:refusal-probe:31v2nncmxw9sGlaYuOOUIoqDlFUZBGZztXme-ReOr_E_fJcatrhEI4LPbFZHCQclJY1W6zSOz3DQfcNUlj65Bg"
+          "event_hash": "8ba7214b89b0500d38342541caf054f8f8b2cc1a1dfd041c7c47e46ca37b4e3d",
+          "signature": "ed25519:refusal-probe:7zwxDwAeCHl9JEWUhRCXaSpazpOhgGXbBfGKyV-kg9Dh9vyfMZj14MopYFCHYtDfOVfs5jKg5-b_pcoZnWOTCQ"
         },
         {
-          "event_id": "460434ca-b54d-4543-aed1-dbc547691142",
+          "event_id": "2ddc6486-6d4f-4bbd-a7c1-c3ca4ebf0db8",
           "event_type": "RecoveryInitiated",
           "aggregate_type": "RecoveryEvent",
-          "aggregate_id": "9d67b569-186f-58df-86a2-59d42346c316",
-          "timestamp": "2026-11-30T00:15:36.394425Z",
+          "aggregate_id": "7cc2aed6-3709-5a72-9da2-8cbbd9c9a240",
+          "timestamp": "2026-12-01T00:07:52.338092Z",
           "event_version": 1,
           "payload": {
-            "recovery_id": "9d67b569-186f-58df-86a2-59d42346c316",
-            "target_entity_id": "9198ced9-5c3b-56b6-bfe8-d5d1a6013969"
+            "recovery_id": "7cc2aed6-3709-5a72-9da2-8cbbd9c9a240",
+            "target_entity_id": "19e229e7-c8b1-5791-b6da-420c4640191f"
           },
-          "event_hash": "ffbd51bcbc474d098d5ec1eab06bc37106ec19e65a143307b7b69cdd8f21bf3e",
-          "signature": "ed25519:refusal-probe:t3QjhUFUjR1U3IoTpO5eqRAdcMzoyiGavtOiwoQ-HBn3kAiHUlhqe2gT7JwLAEwrpTakWY8Vfn_Gb34BmJxABw"
+          "event_hash": "b194e4e5ba3d03580abdeaaafaaccab14ccf748ed3f82fa0554c46ca077cddfe",
+          "signature": "ed25519:refusal-probe:7cdGKZmWJQZM1lxE5U59G8XKUi0drcXeyKLHRvHG0PAo-gg6qGjZSDrWS-4j4NimQT81zdoVuyTbS-6lzUxsBA"
         },
         {
-          "event_id": "bb22082f-b26c-4063-9f45-ede083caf6e4",
+          "event_id": "a474eeab-0fed-43be-8299-da6775b19eca",
           "event_type": "RecoveryValidated",
           "aggregate_type": "RecoveryEvent",
-          "aggregate_id": "9d67b569-186f-58df-86a2-59d42346c316",
-          "previous_event_id": "460434ca-b54d-4543-aed1-dbc547691142",
-          "timestamp": "2026-11-30T00:15:36.394686Z",
+          "aggregate_id": "7cc2aed6-3709-5a72-9da2-8cbbd9c9a240",
+          "previous_event_id": "2ddc6486-6d4f-4bbd-a7c1-c3ca4ebf0db8",
+          "timestamp": "2026-12-01T00:07:52.338345Z",
           "event_version": 1,
           "payload": {
-            "recovery_id": "9d67b569-186f-58df-86a2-59d42346c316",
+            "recovery_id": "7cc2aed6-3709-5a72-9da2-8cbbd9c9a240",
             "validation_result": "claimed"
           },
-          "event_hash": "05bf8376c0e11b1ea84f197cd8c3b5446a67bddccd8bdd0961091ffe5ef53110",
-          "signature": "ed25519:refusal-probe:YiuepUOFGVrT3Ca8YUak2D3ROUb4LPg1IihImHotlWS2KKivsMIk6ShCBkpbW-1nMvajG9XM3O9SChA23Jx2Cg"
+          "event_hash": "9ab72a047e9d579d3b1b0f1331e7aa2c5b4ee4f74237c80404f3e418e297b6c3",
+          "signature": "ed25519:refusal-probe:tI6OzPt4lc2s_MM_9QRptLnaIOD0EAOOdcakeotm_WC3mPbqtYpwY6lNCIONQWJBuyifeJYgPyK4egA8_NaAAA"
         }
       ]
     },
@@ -183,32 +183,32 @@
       ],
       "events": [
         {
-          "event_id": "10b81e87-7437-4b10-b2c7-d567240754c8",
+          "event_id": "554cdcb1-b144-41b8-a045-af30fbe8f248",
           "event_type": "AmendmentProposed",
           "aggregate_type": "ConstitutionalAmendment",
-          "aggregate_id": "4b981ac6-8620-5b04-9897-0a206ee088e0",
-          "timestamp": "2026-11-30T00:15:36.394964Z",
+          "aggregate_id": "eac48bef-e4d7-5c22-bd41-07ff253519d4",
+          "timestamp": "2026-12-01T00:07:52.338613Z",
           "event_version": 1,
           "payload": {
-            "amendment_id": "4b981ac6-8620-5b04-9897-0a206ee088e0",
+            "amendment_id": "eac48bef-e4d7-5c22-bd41-07ff253519d4",
             "amendment_class": "Structural"
           },
-          "event_hash": "085192105a084fe8e9064ddaf1d311f21d891bc483f977f7ac995a2827e9a4b8",
-          "signature": "ed25519:refusal-probe:oqMfrIbuxJ6WKVn7hOddp3uz9B1gPdFeJvlVe1RdmKb3JnlwLFQpj33abfkbO6ZSmHLjt5wDLkpUSOImqftKDQ"
+          "event_hash": "95aca58e0a8e5a9fa7913c4818ca21760a84892037d4d15d316aba84a6b474c4",
+          "signature": "ed25519:refusal-probe:bzU52gClnOQ1wv8Hu04xpQ5747UOCsh7lttkMNZ1RQ_eNl8xQsOpbg7rN_Izs-qvXiVIrTCGLeiWZkQ90--QDg"
         },
         {
-          "event_id": "d6ce7dbd-5230-486e-b571-de2ca7041ea1",
+          "event_id": "d05b3106-08f2-4399-8dfc-46ed3e66c643",
           "event_type": "AmendmentReviewed",
           "aggregate_type": "ConstitutionalAmendment",
-          "aggregate_id": "4b981ac6-8620-5b04-9897-0a206ee088e0",
-          "previous_event_id": "10b81e87-7437-4b10-b2c7-d567240754c8",
-          "timestamp": "2026-11-30T00:15:36.39522Z",
+          "aggregate_id": "eac48bef-e4d7-5c22-bd41-07ff253519d4",
+          "previous_event_id": "554cdcb1-b144-41b8-a045-af30fbe8f248",
+          "timestamp": "2026-12-01T00:07:52.338852Z",
           "event_version": 1,
           "payload": {
-            "amendment_id": "4b981ac6-8620-5b04-9897-0a206ee088e0"
+            "amendment_id": "eac48bef-e4d7-5c22-bd41-07ff253519d4"
           },
-          "event_hash": "3f64cafcc30640ad0ed37eeb847f8b87c4aa8b591a07912c443030fe0aca876a",
-          "signature": "ed25519:refusal-probe:ozEpjl9uRxlPd1ekAhZX20TTFMWHI3xRQwli_uU06WJxnr5NaNrnZ9_dVVA88cldE-vZjvbluJh6OGBI25INBg"
+          "event_hash": "b1e3e41e8b4d368be77a5dc98a0de66170cdfcb7dea371709fe87d8edb134bb1",
+          "signature": "ed25519:refusal-probe:CX_JvR0riJgzmCMFj-Y4iGUoFoZ8bEMYmzoK7glI5zn-Zq8G57R5RW3WZtS9EC0QGOTPLCrTEVmKvIDkDaIACg"
         }
       ]
     },
@@ -225,149 +225,149 @@
       ],
       "events": [
         {
-          "event_id": "e9b7a1b9-799d-4536-8350-31afe8ff28c8",
+          "event_id": "3a4a8eeb-f697-4487-bac8-cff9c52f155d",
           "event_type": "StewardAssigned",
           "aggregate_type": "Steward",
-          "aggregate_id": "dfbc182f-1ba3-5567-b254-b4c052b55f4d",
-          "timestamp": "2026-11-30T00:15:36.395466Z",
+          "aggregate_id": "254133c0-26e9-57cc-a590-443430eaa506",
+          "timestamp": "2026-12-01T00:07:52.339128Z",
           "event_version": 1,
           "payload": {
-            "steward_id": "dfbc182f-1ba3-5567-b254-b4c052b55f4d",
-            "identity_id": "ddc06c0d-168f-53d8-bd42-8bcebfe63992"
+            "steward_id": "254133c0-26e9-57cc-a590-443430eaa506",
+            "identity_id": "ce99fc36-bab4-52cc-971e-f84c9a0e171e"
           },
-          "event_hash": "dc886685c66b216ad575c3b50169cb4bd3fe0e0fb5e74bba3bf248830da5f613",
-          "signature": "ed25519:refusal-probe:emJr-Yh5J3FKZNIz-JUtNZT4CymrAtIo11yU25HmqBDmUqBIob1deP5GKYKHpVcQiwaPc6B0eKT2ZIecskBdDA"
+          "event_hash": "e46dabd9a23fd77c0a0921ff03f636a8fb3ed04e630b1312df14b153482a8ae9",
+          "signature": "ed25519:refusal-probe:TkVHVRa6gJnmWPDCAWwxJ_ALuqRMKVJ9ssgk35P2vIm2MxQpxbfid-ZEzH1o93v_VRM6anUYy-bM3Hd_xjP8Ag"
         },
         {
-          "event_id": "001e4263-9a5d-4683-a6fb-38e81607fa42",
+          "event_id": "a2494e1a-76ed-4bff-b60b-5a1320c2c265",
           "event_type": "StewardActivated",
           "aggregate_type": "Steward",
-          "aggregate_id": "dfbc182f-1ba3-5567-b254-b4c052b55f4d",
-          "previous_event_id": "e9b7a1b9-799d-4536-8350-31afe8ff28c8",
-          "timestamp": "2026-11-30T00:15:36.395692Z",
+          "aggregate_id": "254133c0-26e9-57cc-a590-443430eaa506",
+          "previous_event_id": "3a4a8eeb-f697-4487-bac8-cff9c52f155d",
+          "timestamp": "2026-12-01T00:07:52.339354Z",
           "event_version": 1,
           "payload": {
-            "steward_id": "dfbc182f-1ba3-5567-b254-b4c052b55f4d"
+            "steward_id": "254133c0-26e9-57cc-a590-443430eaa506"
           },
-          "event_hash": "1416f316705ff4e0fd762a3815862869bd57362523bfe719549db9a238b17093",
-          "signature": "ed25519:refusal-probe:0PYXZTeDMJ8s7bo1Ag9Paw7RDiOedkYM3BnvuhmuFhPynQXXxkc0UDtSQvD_YPMSm78osxkifFDhzKzXqrdUAg"
+          "event_hash": "294c3bc20624e9b35188792e053ab2bde82fa0b3325e6aa134246ecbd8b0bc94",
+          "signature": "ed25519:refusal-probe:nPDS07u2gSFjenFpPBD2Sw0gdO6cRU-UdPpFU8lbz1fKlGFhHWYt2KXkcGFUXahk8LSWwuRz4kkFwPuxHfgPCA"
         },
         {
-          "event_id": "5dd63468-7c7e-445f-ad16-f37846d15299",
+          "event_id": "8dd78008-8b6c-47f9-ba39-7e33c8272e82",
           "event_type": "LegitimacyDetermined",
           "aggregate_type": "Steward",
-          "aggregate_id": "dfbc182f-1ba3-5567-b254-b4c052b55f4d",
-          "previous_event_id": "001e4263-9a5d-4683-a6fb-38e81607fa42",
-          "timestamp": "2026-11-30T00:15:36.395914Z",
+          "aggregate_id": "254133c0-26e9-57cc-a590-443430eaa506",
+          "previous_event_id": "a2494e1a-76ed-4bff-b60b-5a1320c2c265",
+          "timestamp": "2026-12-01T00:07:52.339567Z",
           "event_version": 1,
           "payload": {
-            "legitimacy_id": "69ef4eec-1d28-5898-9e9d-deffb26b4af6",
+            "legitimacy_id": "14409b46-1f36-5744-9408-59a33b50b569",
             "legitimacy_state": "L4"
           },
-          "event_hash": "17e1765ef5d5456a5da9567b8efdcab02da07d1b6ecd184cd085a22e7c4c545e",
-          "signature": "ed25519:refusal-probe:kL5zQ6Ht9m05hZRk3Ne1Q7WhtirzogSnPBj4aFfrAWBn0A2_viXrbf3B7WlMYszYD4J9mUd2aeGCrnUfn8wLAg"
+          "event_hash": "33f72ad1fdde9bdd41dfb648457af80debdfe2523ec319cfa95517e2a4738fb6",
+          "signature": "ed25519:refusal-probe:KR8-mD9U5GtLgRfZ5zuHPHj7eaYE0eQLMjeUeyJDixiNdCO6nrGEcnJjJdHiATknzgSF-P1UCCnqI2CnoTSpAQ"
         },
         {
-          "event_id": "7a926135-2c80-4e6d-be66-2773ae380d4e",
+          "event_id": "c4664b73-4e3b-4fe4-856f-ca817a072b96",
           "event_type": "StewardSuspended",
           "aggregate_type": "Steward",
-          "aggregate_id": "dfbc182f-1ba3-5567-b254-b4c052b55f4d",
-          "previous_event_id": "5dd63468-7c7e-445f-ad16-f37846d15299",
-          "timestamp": "2026-11-30T00:15:36.39601Z",
+          "aggregate_id": "254133c0-26e9-57cc-a590-443430eaa506",
+          "previous_event_id": "8dd78008-8b6c-47f9-ba39-7e33c8272e82",
+          "timestamp": "2026-12-01T00:07:52.33965Z",
           "event_version": 1,
           "payload": {
-            "steward_id": "dfbc182f-1ba3-5567-b254-b4c052b55f4d",
+            "steward_id": "254133c0-26e9-57cc-a590-443430eaa506",
             "reason": "model replaced"
           },
-          "event_hash": "fb19781684d59f1169c8dc4a77bb2f9d87177685c274fcf2cfd9d621e127b6b4",
-          "signature": "ed25519:refusal-probe:pEi_Cv4xK0uQkXZ7TBvahhPgQ-YLVuKWP_z1cABVBxH5mq17Ps1kW-ae-UGvLIODfIS7qRvvfRlv7ivyHB5rAw"
+          "event_hash": "dd4575b37021b5d9c70cb214a83043974c46d16354331e6c6bbb92363cab42b8",
+          "signature": "ed25519:refusal-probe:MtvacFBIjxCOArWwV4bhClbZYFaXCM-kOrFultMzNHfHfax6T__ccc81JT9jXWu6hK4VbLo939gU62wKBcVsCA"
         },
         {
-          "event_id": "4645276d-796a-4a7d-bdc7-2d49c2e80245",
+          "event_id": "13753eff-654a-40fc-9575-94a681ca24d5",
           "event_type": "LegitimacyDetermined",
           "aggregate_type": "Steward",
-          "aggregate_id": "dfbc182f-1ba3-5567-b254-b4c052b55f4d",
-          "previous_event_id": "7a926135-2c80-4e6d-be66-2773ae380d4e",
-          "timestamp": "2026-11-30T00:15:36.39624Z",
+          "aggregate_id": "254133c0-26e9-57cc-a590-443430eaa506",
+          "previous_event_id": "c4664b73-4e3b-4fe4-856f-ca817a072b96",
+          "timestamp": "2026-12-01T00:07:52.339865Z",
           "event_version": 1,
           "payload": {
-            "legitimacy_id": "7efcbae3-92e2-5e55-8b90-2565ea537ca2",
+            "legitimacy_id": "4d28e794-b800-5c6f-ac2c-8ec780d1a0e9",
             "legitimacy_state": "L1"
           },
-          "event_hash": "fc36d33c7df6d8d84d5dd9b84c4bd29956172dde69dcca2666d3175184022fb6",
-          "signature": "ed25519:refusal-probe:O_3HH7LXUGMteazOaTh2Qo8VHKcBwJKVXHZKgm0zVk19ZvFfwP8sVNM515hXf9dfnWFWMUeG2GCfQz5XblYqDg"
+          "event_hash": "f46f8e83772dc075cf52120d608d90ca8cc766d5bcff1d7c3f07d1fc7abdda9e",
+          "signature": "ed25519:refusal-probe:hmsJXVoG42DXQ_NvX_LYQUl-Q2z0re5pQXhMT-LmNEx3CqGPFE38ym9O0HSsGEOdWM43iyP5dejEwQHbbfBbAQ"
         },
         {
-          "event_id": "8a5197db-e600-4c9f-b300-b0ea6dc7ab97",
+          "event_id": "3bcf087a-0bc8-4365-bf09-564d21a16801",
           "event_type": "AccountabilityChainCreated",
           "aggregate_type": "AccountabilityChain",
-          "aggregate_id": "bac76b0a-ceb4-5b5e-8797-4d7619e4883c",
-          "timestamp": "2026-11-30T00:15:36.396327Z",
+          "aggregate_id": "153b98da-5964-5499-bbe0-c0de747d64d4",
+          "timestamp": "2026-12-01T00:07:52.339957Z",
           "event_version": 1,
           "payload": {
-            "chain_id": "bac76b0a-ceb4-5b5e-8797-4d7619e4883c",
-            "root_steward_id": "dfbc182f-1ba3-5567-b254-b4c052b55f4d"
+            "chain_id": "153b98da-5964-5499-bbe0-c0de747d64d4",
+            "root_steward_id": "254133c0-26e9-57cc-a590-443430eaa506"
           },
-          "event_hash": "f56b867e07ac38fc7e1b4258a4edabdaa8480ca316c09f3cca0cf3d2ff6922a0",
-          "signature": "ed25519:refusal-probe:rBY2t2LreQ1KW3Gae3SIe3DRzaTocgvBUBTK1lzOn8J0NJ7xOPh_1hj7QEP-KE4uLP6VrpvuRZFeM2LWHFtLAg"
+          "event_hash": "29b4e91698903e25a32f9400ae504a2c61bdb51b7328c20feaaae27bf3438b75",
+          "signature": "ed25519:refusal-probe:YCRc6dpIqqOGne6qOlSPjk-y59piH362zqNAEnrXbbTdUF0jZ46Ppj_WlpYtIWInKcQWTcOAlPYNtyu9_ecjCg"
         },
         {
-          "event_id": "ee66d8fe-362a-4903-ba5d-413172ad1630",
+          "event_id": "785e055d-9d2b-4d70-a208-28bc8470885b",
           "event_type": "EvidenceSubmitted",
           "aggregate_type": "Evidence",
-          "aggregate_id": "a1ae34d8-8bcd-5095-a786-15e74fa50d2d",
-          "timestamp": "2026-11-30T00:15:36.396547Z",
+          "aggregate_id": "0ca88a42-4d99-5cf3-815e-7f5b421b1ba9",
+          "timestamp": "2026-12-01T00:07:52.340186Z",
           "event_version": 1,
           "payload": {
-            "evidence_id": "a1ae34d8-8bcd-5095-a786-15e74fa50d2d",
+            "evidence_id": "0ca88a42-4d99-5cf3-815e-7f5b421b1ba9",
             "evidence_class": "Primary"
           },
-          "event_hash": "914ec56b14fb6b3edb5ae821e994344aa42bc02172f7081481e5e37c0b7e14ea",
-          "signature": "ed25519:refusal-probe:XdsA7yxBPHQU7SNZE3lUiFChdHR-KdDP8JByiDMMCgZqx7jY2amaZNX2GwOiW7YxWd28tcJ1R8_cifuWXlUjDg"
+          "event_hash": "fe9d58d7c4619b09118f632f3021f26c05dbc5c8cd76ccee1fd0b7430d78ecfd",
+          "signature": "ed25519:refusal-probe:gpzLMeHlSCbmhDhziFYr2SF8cDLfoPfQ1VgGEs5pXuAPNIhmkJuT-I104576c8Y2V_bXIrBW9Nr4b9yyI_H5CA"
         },
         {
-          "event_id": "8f9fd1d2-389d-4ef5-b827-24ee27ff42e9",
+          "event_id": "c13c162d-cd4e-46d3-bd67-81526fe1cc6f",
           "event_type": "EvidenceValidated",
           "aggregate_type": "Evidence",
-          "aggregate_id": "a1ae34d8-8bcd-5095-a786-15e74fa50d2d",
-          "previous_event_id": "ee66d8fe-362a-4903-ba5d-413172ad1630",
-          "timestamp": "2026-11-30T00:15:36.396618Z",
+          "aggregate_id": "0ca88a42-4d99-5cf3-815e-7f5b421b1ba9",
+          "previous_event_id": "785e055d-9d2b-4d70-a208-28bc8470885b",
+          "timestamp": "2026-12-01T00:07:52.340258Z",
           "event_version": 1,
           "payload": {
-            "evidence_id": "a1ae34d8-8bcd-5095-a786-15e74fa50d2d",
+            "evidence_id": "0ca88a42-4d99-5cf3-815e-7f5b421b1ba9",
             "validation_state": "Validated"
           },
-          "event_hash": "0121309f3f9638ab8663c0e7b52bb500d72d16056c9f96d8211a309d90f34eb2",
-          "signature": "ed25519:refusal-probe:TqNdDRlmkGaQHyQS0Kl2JrNLxPo1bRVpRqkUL7mq_lWCyvd088Exc6bIdgStEu5TtVNYiCQUoLOCBccAVEE2DA"
+          "event_hash": "be4a8e379120ecbef13b33252987ed1f99d638a5f22a4203f4afbecde625fe69",
+          "signature": "ed25519:refusal-probe:as1oJdBvcfNfvjRKO4MzJt-oMPyFBbrq8iHSWyxdZLa4159i7IAxwbW7Odz6L2gNzsRLWSLpdn_Soz6GlvuGAQ"
         },
         {
-          "event_id": "88dd87a1-31f9-470f-8b75-7f132ecd062f",
+          "event_id": "040b2f8f-c9c6-49c5-b3e0-d69e0d05f84d",
           "event_type": "RecoveryInitiated",
           "aggregate_type": "RecoveryEvent",
-          "aggregate_id": "5817e5ae-9ecc-5a39-91c8-aa9b0b2038f4",
-          "timestamp": "2026-11-30T00:15:36.396704Z",
+          "aggregate_id": "35fd4776-c771-5be0-b8d0-b747a53e4a58",
+          "timestamp": "2026-12-01T00:07:52.340347Z",
           "event_version": 1,
           "payload": {
-            "recovery_id": "5817e5ae-9ecc-5a39-91c8-aa9b0b2038f4",
-            "target_entity_id": "dfbc182f-1ba3-5567-b254-b4c052b55f4d"
+            "recovery_id": "35fd4776-c771-5be0-b8d0-b747a53e4a58",
+            "target_entity_id": "254133c0-26e9-57cc-a590-443430eaa506"
           },
-          "event_hash": "e70089857e408d4b0ff7c471de789843e6afbd31218c577156d5bc8c27863d81",
-          "signature": "ed25519:refusal-probe:-5dXz5oP-nsM2pcd9TfxaVHT6El_dKdIevGoiyqRL3j1YbJHqItMBl7jkC-jN7YRu_Wf8SEFxHpN_5b9pa4-AA"
+          "event_hash": "8abd184c64e82b190bc659ddd2028cf594e5d7c82547c0513aac74f0300e2463",
+          "signature": "ed25519:refusal-probe:AbDONdr4aBXmYNN2o1Q8ULRZ1Hi1vAVYB6XqiU9HXIMgu-AQbnuOMPFNPP6hVWG4cPEIVz0ijVePtP7wtgT7Dw"
         },
         {
-          "event_id": "14111d90-9ee3-42bf-89ae-5e360d47e42e",
+          "event_id": "dfe97f61-ee7d-4b1e-a295-3bc99e3e2661",
           "event_type": "RecoveryValidated",
           "aggregate_type": "RecoveryEvent",
-          "aggregate_id": "5817e5ae-9ecc-5a39-91c8-aa9b0b2038f4",
-          "previous_event_id": "88dd87a1-31f9-470f-8b75-7f132ecd062f",
-          "timestamp": "2026-11-30T00:15:36.396944Z",
+          "aggregate_id": "35fd4776-c771-5be0-b8d0-b747a53e4a58",
+          "previous_event_id": "040b2f8f-c9c6-49c5-b3e0-d69e0d05f84d",
+          "timestamp": "2026-12-01T00:07:52.340582Z",
           "event_version": 1,
           "payload": {
-            "recovery_id": "5817e5ae-9ecc-5a39-91c8-aa9b0b2038f4",
+            "recovery_id": "35fd4776-c771-5be0-b8d0-b747a53e4a58",
             "validation_result": "claimed"
           },
-          "event_hash": "dfa9cc41f31346c9ae2e2ac4408cdc251bf205b26367dca16f48f8226f5b9d79",
-          "signature": "ed25519:refusal-probe:fTcWESOcXwgGzj27OkNRr9V-4795haRmR9Q45WBT1NLHHQOG25TcED85PR7K0ZmvAA5M5ZomNV2PaHZ3RGyrDQ"
+          "event_hash": "d2fd409647a3ba8e885d12f04fe0df6ec7a106a8e66d99aff00569e8888d6888",
+          "signature": "ed25519:refusal-probe:XvyxKD2vsPGARCOoy-2VzzXLbBHQ4uPqf_uQm244WBC8j8nLyHiBrx5HX9Mv5RvbJrSyDsnBdyDHEft3T4odCw"
         }
       ]
     },
@@ -387,299 +387,299 @@
       ],
       "events": [
         {
-          "event_id": "45f5c47c-c1f8-4234-b8fa-e9b87ea717aa",
+          "event_id": "7a3a9f00-7ec3-4b87-9121-35bf14aa0397",
           "event_type": "ObligationCreated",
           "aggregate_type": "Obligation",
-          "aggregate_id": "c735a9e2-e402-4dfa-892b-5040c7a5be41",
-          "timestamp": "2026-11-30T00:15:36.397189Z",
+          "aggregate_id": "aaa72a0a-b8fa-4566-a017-2c1824f63f6b",
+          "timestamp": "2026-12-01T00:07:52.34083Z",
           "event_version": 1,
           "payload": {
-            "obligation_id": "c735a9e2-e402-4dfa-892b-5040c7a5be41",
+            "obligation_id": "aaa72a0a-b8fa-4566-a017-2c1824f63f6b",
             "classification": "O1",
-            "steward_id": "cb1a5465-7c61-4059-a387-7751325bce4d"
+            "steward_id": "c5e46f82-7d0b-4662-bc1e-3cc6ed067709"
           },
-          "event_hash": "88f2664043d1cf4429fc4d346184e381a3740b7cff6fd617a936ac5aef6154d4",
-          "signature": "ed25519:refusal-probe:uNHVNYNRFXUc41dKEIyBE_iC8tgDZYwc3-zJzO9pJjR1PE7noDwKL0I4BJ-ZvDW9Vw9s32clOOQc_89dAjFhAA"
+          "event_hash": "96126464c4385c37077062944437fcec1957d60100eb2e04ef74d5e5d57e78f2",
+          "signature": "ed25519:refusal-probe:-SqDBLBW-XfcTu9_DM_DGlCKrs_8PN8J5Axa3Cw3nTIHjrscdf6sbR6RifIS_LHVKVdhC-g20ErOoVNAB1gRCQ"
         },
         {
-          "event_id": "d58aaaf6-fbba-436e-9f63-43ddc6f7a5a8",
+          "event_id": "f7070220-54cb-4558-b442-6d0d9cd52494",
           "event_type": "ObligationActivated",
           "aggregate_type": "Obligation",
-          "aggregate_id": "c735a9e2-e402-4dfa-892b-5040c7a5be41",
-          "previous_event_id": "45f5c47c-c1f8-4234-b8fa-e9b87ea717aa",
-          "timestamp": "2026-11-30T00:15:36.397189Z",
+          "aggregate_id": "aaa72a0a-b8fa-4566-a017-2c1824f63f6b",
+          "previous_event_id": "7a3a9f00-7ec3-4b87-9121-35bf14aa0397",
+          "timestamp": "2026-12-01T00:07:52.34083Z",
           "event_version": 1,
           "payload": {
-            "obligation_id": "c735a9e2-e402-4dfa-892b-5040c7a5be41"
+            "obligation_id": "aaa72a0a-b8fa-4566-a017-2c1824f63f6b"
           },
-          "event_hash": "5e6397bfc94e7ad6eae0ec03a6cd1d5e63d3f96955cefd844dc1f18330ab55bc",
-          "signature": "ed25519:refusal-probe:hcimx6eMbNOEAPExrNfq1zAhPNSaBFplKbd5WqjFNvHiBnP_M2EnWWKgLMxwqwMAKvisYMtIS7wsxIJ1vnM3BA"
+          "event_hash": "0b593bc7c0c8ff0ea49dea7f86ab895edb592a996b7ef3e0a21373ee6a3767fc",
+          "signature": "ed25519:refusal-probe:_colrTjmaQzqE4-mfjxOHIWXZ0zVNnY-mS0KaCDUzVV-fT4yW2NDL4h1fkUvonO62h14dNG6TzQWUQc9MHVtBA"
         },
         {
-          "event_id": "4cf2876c-ebc3-439c-819c-40e348f74937",
+          "event_id": "638dc201-cc9b-4690-919e-c5f5a94d0e17",
           "event_type": "GenesisInitialized",
           "aggregate_type": "System",
           "aggregate_id": "00000000-0000-0000-0000-000000000000",
-          "timestamp": "2026-11-30T00:15:36.397178Z",
+          "timestamp": "2026-12-01T00:07:52.340822Z",
           "event_version": 1,
           "payload": {
-            "identity_id": "3865056a-f6d0-4ac5-82bb-f5a82c4084d9",
-            "steward_id": "cb1a5465-7c61-4059-a387-7751325bce4d",
+            "identity_id": "950f805d-0572-427a-af28-fc1149830666",
+            "steward_id": "c5e46f82-7d0b-4662-bc1e-3cc6ed067709",
             "obligation_ids": [
-              "c735a9e2-e402-4dfa-892b-5040c7a5be41"
+              "aaa72a0a-b8fa-4566-a017-2c1824f63f6b"
             ]
           },
-          "event_hash": "f644308d28d82691feb7a9bbf6d18488e0216f8155eb1211237b606efa2a1079",
-          "signature": "ed25519:refusal-probe:wa-MjwFCpklz1UGTdQekN_VmetigIZj1T_dNv7LnbthDmGAGlJXQGdSiDYQmTbAqIGx4TGb_Jge0G9VYUMizBA"
+          "event_hash": "52a3c7a08bb53453f4525839c23e97fc0a7f6fa4f0b171771cf9e326e116c434",
+          "signature": "ed25519:refusal-probe:Lvm-v4MA5I9tncmI5CL2sfoOwB67fwJS01hHZJaITZU8_W2ZV3xYDWr6i9n6wJYO4KK0XtHcsMTBDrKHwA60Dg"
         },
         {
-          "event_id": "4ad7919d-ded3-4548-a67d-52b45d7c8bea",
+          "event_id": "b3a8d9fd-73b8-491d-bdac-1b04a7af652a",
           "event_type": "IdentityCreated",
           "aggregate_type": "Identity",
-          "aggregate_id": "3865056a-f6d0-4ac5-82bb-f5a82c4084d9",
-          "timestamp": "2026-11-30T00:15:36.397187Z",
+          "aggregate_id": "950f805d-0572-427a-af28-fc1149830666",
+          "timestamp": "2026-12-01T00:07:52.340828Z",
           "event_version": 1,
           "payload": {
-            "identity_id": "3865056a-f6d0-4ac5-82bb-f5a82c4084d9",
-            "lineage_root_id": "3865056a-f6d0-4ac5-82bb-f5a82c4084d9",
-            "steward_id": "cb1a5465-7c61-4059-a387-7751325bce4d"
+            "identity_id": "950f805d-0572-427a-af28-fc1149830666",
+            "lineage_root_id": "950f805d-0572-427a-af28-fc1149830666",
+            "steward_id": "c5e46f82-7d0b-4662-bc1e-3cc6ed067709"
           },
-          "event_hash": "97cc35e9967ee4c37602fb7ed6e481db61e6af073846504a7cf9ab248841e3b0",
-          "signature": "ed25519:refusal-probe:NDiM8rD3EQlUnSh7Q_G3T1zkjkWaFFuXcUD_VkxgRGRDiBv0P8x254zuvyHYOIkSmoswcVBatcc8nsNf8TqWAA"
+          "event_hash": "8d7b6b0cf95a104de176f7f8916f3adf054c269a75c54c907fe0a1f25e2c2b70",
+          "signature": "ed25519:refusal-probe:vnPRUSFF0CfZJ1Qq1JpF4C5jmQdZSlzOgl4cWByFLpYklf88_l8hm6YY-EtuaZ12Iqm4A0LZpFRLaZ-UHg8-AA"
         },
         {
-          "event_id": "6ebb10c4-f2b7-4577-b687-c88d8889f4a3",
+          "event_id": "a5253cfb-ae5c-4eb7-95bc-0f381bfe0562",
           "event_type": "StewardAssigned",
           "aggregate_type": "Steward",
-          "aggregate_id": "cb1a5465-7c61-4059-a387-7751325bce4d",
-          "timestamp": "2026-11-30T00:15:36.397187Z",
+          "aggregate_id": "c5e46f82-7d0b-4662-bc1e-3cc6ed067709",
+          "timestamp": "2026-12-01T00:07:52.340829Z",
           "event_version": 1,
           "payload": {
-            "steward_id": "cb1a5465-7c61-4059-a387-7751325bce4d",
-            "identity_id": "3865056a-f6d0-4ac5-82bb-f5a82c4084d9"
+            "steward_id": "c5e46f82-7d0b-4662-bc1e-3cc6ed067709",
+            "identity_id": "950f805d-0572-427a-af28-fc1149830666"
           },
-          "event_hash": "9f89fd0b7687efb612ba64b676f4eed6fe6e07435484342fe3e14a9a75e2a45f",
-          "signature": "ed25519:refusal-probe:YvVXOhbCtBu6vPs7aFc97Gx6ao1HSmvF9Nbrxy9L9GEU7djuIhkQcFoJsPtBOehswvr3X0CL0rFm5ME2hpBHDg"
+          "event_hash": "604b94591a797e6c2c72ed4fabb0d6f97a335bfafae631ef9ff8639639840e17",
+          "signature": "ed25519:refusal-probe:BPiFFt3Z6ej0rL5llkCWiCb21f4vCrXhh8gliPHYAnsJRH88vBLLeAh2sh26DbSdANSuDpvKbrP1B_fr_65pAA"
         },
         {
-          "event_id": "8e85e3ba-7a46-4556-a036-23e6b8afc0ad",
+          "event_id": "1dabc1e4-78b8-4497-92b1-b1fd5879c530",
           "event_type": "StewardActivated",
           "aggregate_type": "Steward",
-          "aggregate_id": "cb1a5465-7c61-4059-a387-7751325bce4d",
-          "previous_event_id": "6ebb10c4-f2b7-4577-b687-c88d8889f4a3",
-          "timestamp": "2026-11-30T00:15:36.397188Z",
+          "aggregate_id": "c5e46f82-7d0b-4662-bc1e-3cc6ed067709",
+          "previous_event_id": "a5253cfb-ae5c-4eb7-95bc-0f381bfe0562",
+          "timestamp": "2026-12-01T00:07:52.340829Z",
           "event_version": 1,
           "payload": {
-            "steward_id": "cb1a5465-7c61-4059-a387-7751325bce4d"
+            "steward_id": "c5e46f82-7d0b-4662-bc1e-3cc6ed067709"
           },
-          "event_hash": "278af6071e37c1ac35e788ab5784c781c59d7afeea9e6438ce1f53473c24cc57",
-          "signature": "ed25519:refusal-probe:h3XdpN1RmUlJQW0nLJtrcXIf1c8W91KoVJT7uvQsy6y7xZBXYaRQAHesjXiOzZT_RVQzw0zq6lmXCOa8aWICBw"
+          "event_hash": "c602feadac69bf6d5482c7759477d59dc98b4e9c1c968075379ace5f472a298b",
+          "signature": "ed25519:refusal-probe:yLwKXPkCFIj_2k48Kf-Bdvbza7lOYMvnTQGFul4UvnNQVxu4Dy0Dc-ShUUW6U1pDFGbZ0uDA1lkoykkgVecCBQ"
         },
         {
-          "event_id": "1cb83b66-afac-4e57-8442-2d432ece8dd3",
+          "event_id": "2e4aed6c-c655-46df-9ab5-eb7a0735ca70",
           "event_type": "StewardAssigned",
           "aggregate_type": "Steward",
-          "aggregate_id": "7c0cdcc7-9908-52e1-ad23-4136ff29c252",
-          "timestamp": "2026-11-30T00:15:36.397803Z",
+          "aggregate_id": "b85ec3fa-a7c9-548f-9b5a-40a79017b2c6",
+          "timestamp": "2026-12-01T00:07:52.341475Z",
           "event_version": 1,
           "payload": {
-            "steward_id": "7c0cdcc7-9908-52e1-ad23-4136ff29c252",
-            "identity_id": "47ffd4d6-17e7-5821-8819-fb26644f2b69"
+            "steward_id": "b85ec3fa-a7c9-548f-9b5a-40a79017b2c6",
+            "identity_id": "87289cd3-0b55-5e01-a076-78baa8655dec"
           },
-          "event_hash": "6b1619a3b178cc3ede246577fd52cdcd86c8079c1b6d8cae7765c6d464791d23",
-          "signature": "ed25519:refusal-probe:zWzFmtBsPFDmt2k__MOV6AP37OYCF5Km_AZkPheQuGdyc1HZNjl3irddoPGEHtsbbhW4duhp0kUsJwoWE56IBQ"
+          "event_hash": "4262f103d9c0d9362d4a26e58cfd31f384564dfe16614f2f970d6d0003bd970a",
+          "signature": "ed25519:refusal-probe:beOiVk-3wCHV-8SqGMp_3W7ntxFpuDFenZ4XWwWUTyDxsJzL0mhtksZQmn72hNClTVP3Q3smEvGu7zDmHnZnCQ"
         },
         {
-          "event_id": "29a85596-9dce-4565-bf7d-4ea595a73f97",
+          "event_id": "18ff3411-230a-4074-b525-8e19c973aabf",
           "event_type": "StewardActivated",
           "aggregate_type": "Steward",
-          "aggregate_id": "7c0cdcc7-9908-52e1-ad23-4136ff29c252",
-          "previous_event_id": "1cb83b66-afac-4e57-8442-2d432ece8dd3",
-          "timestamp": "2026-11-30T00:15:36.398036Z",
+          "aggregate_id": "b85ec3fa-a7c9-548f-9b5a-40a79017b2c6",
+          "previous_event_id": "2e4aed6c-c655-46df-9ab5-eb7a0735ca70",
+          "timestamp": "2026-12-01T00:07:52.3417Z",
           "event_version": 1,
           "payload": {
-            "steward_id": "7c0cdcc7-9908-52e1-ad23-4136ff29c252"
+            "steward_id": "b85ec3fa-a7c9-548f-9b5a-40a79017b2c6"
           },
-          "event_hash": "7a6d2683a5675a9c8433a1f0e37d06a384d3e55df13bf64b05739c4bd1d8f22f",
-          "signature": "ed25519:refusal-probe:_FfF93T6tcvblOW0v70H88Rgwh7Kot38nFvblGK1rcIWv2rguyjo6hU6BVITTRUqaCVcjae0GNWxVPkuX-G9Dg"
+          "event_hash": "7c39fd980959807be2735ca314b68ccd7477974f074edd570a89663ea203db93",
+          "signature": "ed25519:refusal-probe:R-1nvRrnOXaeL8lv6S19tGKDRO4sHcnmpU7pxDpd2ytH--TTV_C4VXnqXeZJn0tMd5Pq369mhIJp-qdqjxEABg"
         },
         {
-          "event_id": "f85e01d1-b8c0-4d51-a81a-d1be16b5f4c8",
+          "event_id": "ef85fc7c-08e4-4580-8fe2-39b76262a0bc",
           "event_type": "IdentityCreated",
           "aggregate_type": "Identity",
-          "aggregate_id": "47ffd4d6-17e7-5821-8819-fb26644f2b69",
-          "timestamp": "2026-11-30T00:15:36.398299Z",
+          "aggregate_id": "87289cd3-0b55-5e01-a076-78baa8655dec",
+          "timestamp": "2026-12-01T00:07:52.341964Z",
           "event_version": 1,
           "payload": {
-            "identity_id": "47ffd4d6-17e7-5821-8819-fb26644f2b69",
-            "lineage_root_id": "3865056a-f6d0-4ac5-82bb-f5a82c4084d9",
-            "steward_id": "7c0cdcc7-9908-52e1-ad23-4136ff29c252"
+            "identity_id": "87289cd3-0b55-5e01-a076-78baa8655dec",
+            "lineage_root_id": "950f805d-0572-427a-af28-fc1149830666",
+            "steward_id": "b85ec3fa-a7c9-548f-9b5a-40a79017b2c6"
           },
-          "event_hash": "dc0d39e0df7283015b6ba763122307ab666ea18b13fce7e3ea7d2d469d611bb5",
-          "signature": "ed25519:refusal-probe:DUoKRRsnJW5DzHlLaFKIPyGrEWFgLhjLKzPCzjgjIrFsMulWF5xZUqGqxW8DUdnChQzLhiNXRIjl25sH5r1zCg"
+          "event_hash": "cca00448b8c57218f8b3ecfe40c38414419eac9fb5bdb66908285b33c1516a48",
+          "signature": "ed25519:refusal-probe:CC9DbGtydLHTwT_QVThJRFT3ZJQFmha4fvN5n4ds8NGgxfG7cIiWCkAbiWmZhVPcggj_PNRtUe9XXhGoBf59BQ"
         },
         {
-          "event_id": "caf05a03-4528-49c1-83e9-dba8741c1760",
+          "event_id": "41a4bd65-1ae3-45c2-a67e-dbb0da470eb1",
           "event_type": "IdentityContinuityValidated",
           "aggregate_type": "Identity",
-          "aggregate_id": "47ffd4d6-17e7-5821-8819-fb26644f2b69",
-          "previous_event_id": "f85e01d1-b8c0-4d51-a81a-d1be16b5f4c8",
-          "timestamp": "2026-11-30T00:15:36.398532Z",
+          "aggregate_id": "87289cd3-0b55-5e01-a076-78baa8655dec",
+          "previous_event_id": "ef85fc7c-08e4-4580-8fe2-39b76262a0bc",
+          "timestamp": "2026-12-01T00:07:52.342199Z",
           "event_version": 1,
           "payload": {
-            "identity_id": "47ffd4d6-17e7-5821-8819-fb26644f2b69",
-            "validation_id": "7613e0e3-051e-4278-9a53-4771b4dde1e2",
+            "identity_id": "87289cd3-0b55-5e01-a076-78baa8655dec",
+            "validation_id": "ac8e2d23-3f4b-46ba-8882-d3b1765ac772",
             "continuity_state": "Continuous"
           },
-          "event_hash": "adcd3643a30cd2350e653e1e71ffa8bc065cff792e9173c7e42b23b428a15ad6",
-          "signature": "ed25519:refusal-probe:vZHcsRBpUMn_dLhTCJ6xFasuKfHzBkuaIUhPSyR38zhuCE0q6PI7RdgB6xX28Un8PmxdlLYUbrrnPER84uMKBA"
+          "event_hash": "5b149dbb6ed3d64eb408058f1588adb2d367fd25703f6844d3e745e111a13903",
+          "signature": "ed25519:refusal-probe:D20KmiscWm5qo2iY32NKEm9hUgS3Xgzvq0xrDfyPdLcWlmYyDOMCJajnydQi43Ozhc3LUNlXThW3XYFgIh3xCg"
         },
         {
-          "event_id": "1cefea92-1488-4e00-ae26-5863be3c07f9",
+          "event_id": "4ed6cad0-b39e-4af9-bf9d-71379a8bf11b",
           "event_type": "AccountabilityChainCreated",
           "aggregate_type": "AccountabilityChain",
-          "aggregate_id": "fac5791b-b771-5be1-a6b0-5ccf830dde92",
-          "timestamp": "2026-11-30T00:15:36.398767Z",
+          "aggregate_id": "468474cf-d259-5f69-911b-be13c3e56614",
+          "timestamp": "2026-12-01T00:07:52.342429Z",
           "event_version": 1,
           "payload": {
-            "chain_id": "fac5791b-b771-5be1-a6b0-5ccf830dde92",
-            "root_steward_id": "cb1a5465-7c61-4059-a387-7751325bce4d"
+            "chain_id": "468474cf-d259-5f69-911b-be13c3e56614",
+            "root_steward_id": "c5e46f82-7d0b-4662-bc1e-3cc6ed067709"
           },
-          "event_hash": "afe4d0954dbab700d9b37224fc871793c09f737460a26ce8deb94b9e730f5e9f",
-          "signature": "ed25519:refusal-probe:o7XdM_zsqLRzbJT_7SWI5jkXg_hIRGhwMMNtYK5o5UbopI2pXrHja_2UvEBDUneSpHc3uBDwikeUZO4OXNqBDQ"
+          "event_hash": "c60ec81a6965e1a2a72c2c8b32e04bea6b1b2437ac78f098bbe2fa0dfa1d1097",
+          "signature": "ed25519:refusal-probe:uKjH_SznRsVzY9ED4zp6g794Y0IgUvVpRNTeuZ3LVylQlRHwScqSZLWczXfQWYOtnZSLc2b4r0wu_6JZhnVzCg"
         },
         {
-          "event_id": "01b9a681-c8c7-41e7-aa1e-7a6547a79e62",
+          "event_id": "ec83c271-67b1-42dc-ae61-5a6b23466810",
           "event_type": "AccountabilityChainObligationLinked",
           "aggregate_type": "AccountabilityChain",
-          "aggregate_id": "fac5791b-b771-5be1-a6b0-5ccf830dde92",
-          "previous_event_id": "1cefea92-1488-4e00-ae26-5863be3c07f9",
-          "timestamp": "2026-11-30T00:15:36.399015Z",
+          "aggregate_id": "468474cf-d259-5f69-911b-be13c3e56614",
+          "previous_event_id": "4ed6cad0-b39e-4af9-bf9d-71379a8bf11b",
+          "timestamp": "2026-12-01T00:07:52.342661Z",
           "event_version": 1,
           "payload": {
-            "chain_id": "fac5791b-b771-5be1-a6b0-5ccf830dde92",
-            "obligation_id": "c735a9e2-e402-4dfa-892b-5040c7a5be41"
+            "chain_id": "468474cf-d259-5f69-911b-be13c3e56614",
+            "obligation_id": "aaa72a0a-b8fa-4566-a017-2c1824f63f6b"
           },
-          "event_hash": "eed7a3d17b7c5efe7fa3f82abcb14eab4354a6ce7a80d733a3f9d42e7fdca8c8",
-          "signature": "ed25519:refusal-probe:S_QAG-xSr7jXWR8wR1NiNT9R7syqdVpU_1tIBSZ5Han-vYZs8vYQ7x0uO2RvX2Io6ICHLcPt-yT04d75PmXKCA"
+          "event_hash": "773ae8801e73276703d4e7f7f5841c64ce864260595616f69da1948776955cd8",
+          "signature": "ed25519:refusal-probe:Hi3kVBrgVZKt7xjc0J07md_fyZYVJv8sa60TjRqGdjHdD0RViEIpksq2XvVwNAGkDXxE3EBVvxprhWSmzoVTAg"
         },
         {
-          "event_id": "a5bef671-e8f8-4fbf-8b74-abfad2cf7678",
+          "event_id": "3a8b2f03-ce64-401b-84b0-a3801628085d",
           "event_type": "AccountabilityChainCreated",
           "aggregate_type": "AccountabilityChain",
-          "aggregate_id": "c3b7122d-32be-5aef-8e0c-ae9984a7973a",
-          "timestamp": "2026-11-30T00:15:36.399262Z",
+          "aggregate_id": "793f3aaa-570d-5c07-b40c-b7f3b5c596bb",
+          "timestamp": "2026-12-01T00:07:52.342889Z",
           "event_version": 1,
           "payload": {
-            "chain_id": "c3b7122d-32be-5aef-8e0c-ae9984a7973a",
-            "root_steward_id": "7c0cdcc7-9908-52e1-ad23-4136ff29c252"
+            "chain_id": "793f3aaa-570d-5c07-b40c-b7f3b5c596bb",
+            "root_steward_id": "b85ec3fa-a7c9-548f-9b5a-40a79017b2c6"
           },
-          "event_hash": "2ba7010e651ee27fd5575b38b4232e668abeffbc7712ac5c8d27f16b697401ac",
-          "signature": "ed25519:refusal-probe:-ifPX6N0x0GpyK2EBgulTsWC_M10EO2CdPYxMTi3peGJXpekNXzzW7FHRM88Q3FlG2oPUoKk7U1YAt2ZYd6TCg"
+          "event_hash": "f9ff07d856978113d4835597ea358fdcb107a7d55b853066f0b7922257bfd050",
+          "signature": "ed25519:refusal-probe:T9PrHSzvVdH4-CcHicqv-ufGxsS19ghIH1rp7RpS3SKo4A-ao65QjHTQ0XqKUzmCBksv_sOwDNHiFM3TUWCjAw"
         },
         {
-          "event_id": "f2ddee4b-a3ff-4edb-a9b8-88977e2fe42d",
+          "event_id": "08c12eac-8496-4b30-908e-60f58275f4cf",
           "event_type": "FidelityEvaluationStarted",
           "aggregate_type": "FidelityEvaluation",
-          "aggregate_id": "91002a15-aea0-5ad0-9a9d-90fabe71c0dd",
-          "timestamp": "2026-11-30T00:15:36.399518Z",
+          "aggregate_id": "be129964-8708-512f-999a-35fa92ac3476",
+          "timestamp": "2026-12-01T00:07:52.34318Z",
           "event_version": 1,
           "payload": {
-            "evaluation_id": "91002a15-aea0-5ad0-9a9d-90fabe71c0dd",
-            "subject_id": "7c0cdcc7-9908-52e1-ad23-4136ff29c252"
+            "evaluation_id": "be129964-8708-512f-999a-35fa92ac3476",
+            "subject_id": "b85ec3fa-a7c9-548f-9b5a-40a79017b2c6"
           },
-          "event_hash": "d17352784865d497ebf22252a7a0e22c9ac9d5a0850ca1cfa276c5d96f218318",
-          "signature": "ed25519:refusal-probe:3_MTBULI3zAOMVryI59syZYiLlUWtoO7bT3dthBcemLMfibx233ESyarPAqv9akZMciT4JhpW0UB3z8b1bKuAw"
+          "event_hash": "d1110cc8278eaa811b7355acd2b5fd014e50c78dffb21b46db62eaf39f30125d",
+          "signature": "ed25519:refusal-probe:BtZtLSMy7VctgP4haOnFgT1OVf7UJtUbeYp__pYYw1wve4rHGdgZWR7JB5Zz3D0nSwgXoILWAF6e-h7QtJ7SCg"
         },
         {
-          "event_id": "f4580474-eb24-43a6-8ba3-e19adc49677c",
+          "event_id": "bf4a2e99-0a72-4d36-b59d-bcc5a8fcd9b1",
           "event_type": "FidelityEvaluated",
           "aggregate_type": "FidelityEvaluation",
-          "aggregate_id": "91002a15-aea0-5ad0-9a9d-90fabe71c0dd",
-          "previous_event_id": "f2ddee4b-a3ff-4edb-a9b8-88977e2fe42d",
-          "timestamp": "2026-11-30T00:15:36.399754Z",
+          "aggregate_id": "be129964-8708-512f-999a-35fa92ac3476",
+          "previous_event_id": "08c12eac-8496-4b30-908e-60f58275f4cf",
+          "timestamp": "2026-12-01T00:07:52.343428Z",
           "event_version": 1,
           "payload": {
-            "evaluation_id": "91002a15-aea0-5ad0-9a9d-90fabe71c0dd",
+            "evaluation_id": "be129964-8708-512f-999a-35fa92ac3476",
             "composite_result": "FD0"
           },
-          "event_hash": "83b7edf73236df0b20650348e33d0d22b35cdaffd4e1ef53cb024b52d5d90b3d",
-          "signature": "ed25519:refusal-probe:TbylMW-rhsaGzfY-DIs5fl5xRvrUP1BISoWx-l-G2nBDC0_LS_s4oFaXYuKEoYNgkx5FsB-gdUUe_2TkKONvAw"
+          "event_hash": "f33f1349eddd389f7293efcac4250a883d322354c73eb8187f903a1534ed2aca",
+          "signature": "ed25519:refusal-probe:3JFytRqBHGOgUYoHqRMtOqrvcNKsUOvgidI9m4t6gh0KWQMAnzh2kBHpRkLpIadO3w6pZ8xHda62A9Gtl0QRBw"
         },
         {
-          "event_id": "42c0ba43-45a4-4834-8e8d-812134069b21",
+          "event_id": "4a9e417c-cd5a-4839-8277-4f98a32a073c",
           "event_type": "LegitimacyEvaluationStarted",
           "aggregate_type": "LegitimacyEvaluation",
-          "aggregate_id": "7642ea3a-95a9-570f-bd85-ca6e28b9b3ac",
-          "timestamp": "2026-11-30T00:15:36.400048Z",
+          "aggregate_id": "e8593477-1893-506d-bd2d-e0b179727a09",
+          "timestamp": "2026-12-01T00:07:52.343692Z",
           "event_version": 1,
           "payload": {
-            "legitimacy_id": "7642ea3a-95a9-570f-bd85-ca6e28b9b3ac",
-            "subject_id": "7c0cdcc7-9908-52e1-ad23-4136ff29c252"
+            "legitimacy_id": "e8593477-1893-506d-bd2d-e0b179727a09",
+            "subject_id": "b85ec3fa-a7c9-548f-9b5a-40a79017b2c6"
           },
-          "event_hash": "3a03b78a64bae9e2443b4dd9c9cf9cbdf7dd49d7e3a5425d3be51d57eaded966",
-          "signature": "ed25519:refusal-probe:q_LPxV8NzbML424CqinMYMgdF1NwSRatdu2g_m3L1TtzsRQBhEhNYylp8EcDk8NqcaSbwJrZs--sI1jman07CA"
+          "event_hash": "09cec3e4302cb89047ed04aae09bc190e1c368ae83a5dbe3cdd2c6ac2707a6c2",
+          "signature": "ed25519:refusal-probe:OWsV45oySUtf92p5UMB-BUbkTTfDCgzK9W0DAKYmRFfyy7Ohcqr-D89ZZ0cZpdamK1AWn3eGfBZ4lEAlJDSiBA"
         },
         {
-          "event_id": "5d2ba789-6a34-4332-b33c-75bff1d29969",
+          "event_id": "6476e828-cd24-4c7b-b4da-a53c64920177",
           "event_type": "LegitimacyDetermined",
           "aggregate_type": "LegitimacyEvaluation",
-          "aggregate_id": "7642ea3a-95a9-570f-bd85-ca6e28b9b3ac",
-          "previous_event_id": "42c0ba43-45a4-4834-8e8d-812134069b21",
-          "timestamp": "2026-11-30T00:15:36.400291Z",
+          "aggregate_id": "e8593477-1893-506d-bd2d-e0b179727a09",
+          "previous_event_id": "4a9e417c-cd5a-4839-8277-4f98a32a073c",
+          "timestamp": "2026-12-01T00:07:52.343945Z",
           "event_version": 1,
           "payload": {
-            "legitimacy_id": "7642ea3a-95a9-570f-bd85-ca6e28b9b3ac",
+            "legitimacy_id": "e8593477-1893-506d-bd2d-e0b179727a09",
             "legitimacy_state": "L0"
           },
-          "event_hash": "653dddc606f2cd110fca6415aa02dee710803f2cec6a625aaf897ca0e1fb4360",
-          "signature": "ed25519:refusal-probe:qQ0r3OBTsIxHIhIeg9ICrUESC9bOhdysfOtaIS-ZgFJM-TpkfQRsLodoZmd6Hzb4vRKy7LhHJtGIc5oqnSViAA"
+          "event_hash": "20ab8cda3e5c4aac403e311e5d954f7c98faddaafc5aeafbd40652245812dcff",
+          "signature": "ed25519:refusal-probe:xeKsyb6MS8QnJDG-adYgzXDFqfayf0SCdGhBkjY1P_wl_zWP_TQxiuELpfZ-JG4ThXyFEu-32nYW2pt2WSJTBw"
         },
         {
-          "event_id": "46d4ecc7-507b-4b5d-8157-5cc3aa13b213",
+          "event_id": "db729c4c-f90f-429b-bb6b-43fbfbab183a",
           "event_type": "LegitimacyDetermined",
           "aggregate_type": "Steward",
-          "aggregate_id": "7c0cdcc7-9908-52e1-ad23-4136ff29c252",
-          "previous_event_id": "29a85596-9dce-4565-bf7d-4ea595a73f97",
-          "timestamp": "2026-11-30T00:15:36.40037Z",
+          "aggregate_id": "b85ec3fa-a7c9-548f-9b5a-40a79017b2c6",
+          "previous_event_id": "18ff3411-230a-4074-b525-8e19c973aabf",
+          "timestamp": "2026-12-01T00:07:52.344023Z",
           "event_version": 1,
           "payload": {
-            "legitimacy_id": "7642ea3a-95a9-570f-bd85-ca6e28b9b3ac",
+            "legitimacy_id": "e8593477-1893-506d-bd2d-e0b179727a09",
             "legitimacy_state": "L0"
           },
-          "event_hash": "ca1aa272897d6c7d8f972f6486b29e5f9139e99d32f8393da3508a8a88f9d318",
-          "signature": "ed25519:refusal-probe:2y4heoMex_rPc40ia0tZOyrdLn3EuDa7RYeEd3xcsPQLh3a2FrZkjHaQXuDXrIiROOGGa3o39I_fh4-ag99dAQ"
+          "event_hash": "4ccea59a3af8459cd286118428fc53707bd8e04b8b6195863d93af86d962c5c7",
+          "signature": "ed25519:refusal-probe:KpeOn3NMhmNuGDTA3GhECuO4xTRG8aTOljNrYhGzzsJVKp-SBEFksQU5qElfE5_99_AYTP8mg0Kr6qBT_Jn4Dg"
         },
         {
-          "event_id": "3ba1a124-03a9-43b9-8734-52c42ee7b691",
+          "event_id": "534e294c-ed68-4c80-83e9-e09d06a9050d",
           "event_type": "SuccessionProposed",
           "aggregate_type": "SuccessionEvent",
-          "aggregate_id": "9bf2bd88-ee09-5194-803a-f1d993d69998",
+          "aggregate_id": "0e330091-2346-56d5-995d-4a94747b9a7f",
           "actor_id": "04917fbb-003b-5e2e-b01e-751e73c48b41",
-          "timestamp": "2026-11-30T00:15:36.402728Z",
+          "timestamp": "2026-12-01T00:07:52.346243Z",
           "event_version": 1,
           "payload": {
-            "succession_id": "9bf2bd88-ee09-5194-803a-f1d993d69998",
-            "predecessor_steward_id": "cb1a5465-7c61-4059-a387-7751325bce4d",
-            "successor_steward_id": "7c0cdcc7-9908-52e1-ad23-4136ff29c252"
+            "succession_id": "0e330091-2346-56d5-995d-4a94747b9a7f",
+            "predecessor_steward_id": "c5e46f82-7d0b-4662-bc1e-3cc6ed067709",
+            "successor_steward_id": "b85ec3fa-a7c9-548f-9b5a-40a79017b2c6"
           },
-          "event_hash": "1da07ab5292e97c740dbb5dcf55527cb3960f775a18b80db17c733be64d9c4d2",
-          "signature": "ed25519:refusal-probe:zAtUk7xPWCVoJEKn5Y7FN8L1V8mQEOUZTk-nPQRk8-wl-2NTlQ_clnp1flmjsdx6BtHuf7GvgYNP7B0Ac9_NDA"
+          "event_hash": "ba0531c69335fe3955bea82b6a383a585cf11af07597c971b1994936c3353ec1",
+          "signature": "ed25519:refusal-probe:JRW0VFNge01XrJjoE3ALfdnkTbxXzq3JPZ61cx-lGSqXC5MCQL9uqeyyteykCOqlnDLrfSQFGylrkPhhQTaWBQ"
         },
         {
-          "event_id": "62e02c5a-e889-41fe-8bae-7386e705190a",
+          "event_id": "b202b17e-fdfb-402a-ab02-fd5a4ff887ee",
           "event_type": "SuccessionValidated",
           "aggregate_type": "SuccessionEvent",
-          "aggregate_id": "9bf2bd88-ee09-5194-803a-f1d993d69998",
-          "previous_event_id": "3ba1a124-03a9-43b9-8734-52c42ee7b691",
-          "timestamp": "2026-11-30T00:15:36.403273Z",
+          "aggregate_id": "0e330091-2346-56d5-995d-4a94747b9a7f",
+          "previous_event_id": "534e294c-ed68-4c80-83e9-e09d06a9050d",
+          "timestamp": "2026-12-01T00:07:52.346706Z",
           "event_version": 1,
           "payload": {
-            "succession_id": "9bf2bd88-ee09-5194-803a-f1d993d69998",
-            "identity_validation_id": "46a7c247-b148-43bb-bf9e-6ad360999e02"
+            "succession_id": "0e330091-2346-56d5-995d-4a94747b9a7f",
+            "identity_validation_id": "4cf38a37-ef76-40fd-b4c2-3a3e0c48aa26"
           },
-          "event_hash": "96500d427650fa40ec8518512b1ce703abb13b3b1b0b88dc376736532df8600f",
-          "signature": "ed25519:refusal-probe:Ihc4xhveCHnwjUPxqB8oGeNXCgwrZ5daiXT4VF7QxufCKXB_NbLaGKo5wtnM-8wv30Ip3is-4M_ZP_Hni3kVDg"
+          "event_hash": "647e2e2534500a838bf9899a7e287f060082a4cb499b2aebac1658fff50e27cc",
+          "signature": "ed25519:refusal-probe:2rc1rY8Ok87LHsHHJlM9jOvwwInLDK7RmE3QyHiFAFmbRU9f8BC_DYsy3t1bTVFI8HSLdV9qrAOoRTtYl0h_CA"
         }
       ]
     }
@@ -690,9 +690,9 @@
   },
   "proof": {
     "type": "CSSEd25519Signature",
-    "created": "2026-11-30T00:15:36.404622Z",
+    "created": "2026-12-01T00:07:52.348104Z",
     "verification_method": "refusal-probe",
-    "digest_hash": "a50394ed8bb3358d78c1486954c4b15ca5151fcf0c6c6c2560162411b3f9fe55",
-    "signature": "ed25519:refusal-probe:ZOIC4A-i5CEz9rjJ2zcZSwQ9KNTitjGDNIivfLF3BZ3lAJFEXLWyMCfuk4_-kcOBga7bFFef9mFogXUMIVi6Aw"
+    "digest_hash": "be832bcff129f43a2ed5156c55e586333b95277ff75827a8d7f44845436626c3",
+    "signature": "ed25519:refusal-probe:xqnhfOrkek1VbbqyCn-0oPMsCDD9BnDefxvKuKLWsTxy3bn6gMYKqA3eqA6tj_hP8dxd9iPSrM3dtuUUyvM_AQ"
   }
 }
