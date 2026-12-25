@@ -125,17 +125,17 @@
     }
   ],
   "proof": {
-    "created": "2026-12-24T00:12:38.141181Z",
-    "digest_hash": "cdb6b86bbeb4f472a4a4ed385f5d3ff05821b7a97576653a09be7e9f682ef790",
-    "signature": "ed25519:tFVks18W7Pm8nQyYLA7sUmF0q7z-TkCeLPmxghO0bW4:gUFR8vEgRSXTD6NmrtU2ZiW-o-Eg-FrShtPbAeV7p_aV-NlcbEDKhPZStGrjCwZcFtyWrJL50Zk4xJdr7jtSAQ",
+    "created": "2026-12-25T00:14:56.821052Z",
+    "digest_hash": "2af362fb31b85f5cb86bf87592a01f11c3cfff211d68cb563050a53759ae4395",
+    "signature": "ed25519:hwORTWEjdnNLRggVJqXVnYukXeokq-L7OIuOTsJ1nI0:-0opDQio4oZH1KymlEytXU9EBnkrrL0N8NCS6WFqG5nAWQU9rZRM3V0AP78A9KN7ZjHQcXNu0qfB4eRGJdHxAA",
     "type": "CSSEd25519Signature",
-    "verification_method": "tFVks18W7Pm8nQyYLA7sUmF0q7z-TkCeLPmxghO0bW4"
+    "verification_method": "hwORTWEjdnNLRggVJqXVnYukXeokq-L7OIuOTsJ1nI0"
   },
   "run": {
     "attestation": "self",
-    "completed_at": "2026-12-24T00:12:38.141181Z",
-    "seed": "4b8fe18c230622f8ecdacce11cfd4dbdaf812a8793caaff4e7266fa8843c1c05",
-    "started_at": "2026-12-24T00:12:38.141181Z"
+    "completed_at": "2026-12-25T00:14:56.821052Z",
+    "seed": "bed67f4b9630aeaaa7fdec2a3ff74f205cf120a8821fa8662f6ef273db5036a8",
+    "started_at": "2026-12-25T00:14:56.821052Z"
   },
   "spec": "css-refusal-digest",
   "spec_version": "0.2",
